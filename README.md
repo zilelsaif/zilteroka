@@ -1,6 +1,6 @@
 # ZilTeroka
 
-**Versi semasa: v0.5.0**
+**Versi semasa: v0.5.1**
 
 Portal rasmi ringan untuk permainan pendidikan ZilTeroka. Projek ini dibina dengan HTML5, CSS3 dan JavaScript vanilla, tanpa framework, tracking, akaun, pangkalan data atau storan pelayar.
 
@@ -42,6 +42,13 @@ Versi semasa menggunakan aset rasmi tempatan untuk Kedai Matematik, Makmal Cilik
 Setiap kad menggunakan satu promotional key art WebP 1600 × 900 dengan logo rasmi sudah digabungkan ke dalam komposisi. `logoEmbedded: true` menghalang layer logo kedua daripada dipaparkan.
 
 ## Changelog
+
+### v0.5.1 — Kedai Adik Beta Integration
+
+- Added Kedai Adik as the fifth playable ZilTeroka game.
+- Added centralized live launch configuration and accessible game information.
+- Added Kedai Adik guidance for parents and teachers.
+- Added optimized promotional key art and responsive five-game catalogue layout.
 
 ### v0.5.0 — Production & Installability Polish
 

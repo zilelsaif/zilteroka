@@ -71,19 +71,18 @@ const games = {
   },
   mataHelang: {
     title: "Mata Helang: Cari Kata",
-    description: "Cari perkataan tersembunyi sambil mengasah kosa kata, fokus dan pemerhatian.",
-    summary: "Cari perkataan tersembunyi dalam grid sambil mengasah kosa kata, fokus dan pemerhatian.",
+    description: "Teroka lima mod cari kata, kumpul Jejak Helang dan bina koleksi 30 Kad Raka sambil mengasah kosa kata, fokus dan pemerhatian.",
+    summary: "Teroka lima mod cari kata, kumpul Jejak Helang dan bina koleksi 30 Kad Raka sambil mengasah kosa kata, fokus dan pemerhatian.",
     details: [
       ["Fokus", "Kosa Kata & Pemerhatian"],
       ["Umur", "5–15 tahun"],
-      ["Kategori", "Haiwan, Buah-buahan, Makanan, Sekolah, Kenderaan & Alam"],
-      ["Gaya", "Cari kata interaktif"],
+      ["Mod permainan", "5 mod cari kata"],
+      ["Kemajuan", "Jejak Helang"],
+      ["Koleksi", "30 Kad Raka"],
       ["Peranti", "PC, Tablet & Mobile"],
       ["Kos", "Percuma"],
-      ["Akaun", "Tidak diperlukan"],
-      ["Status", "Beta — Dalam Pembangunan"]
+      ["Akaun", "Tidak diperlukan"]
     ],
-    developmentNote: "Versi semasa sudah boleh dimainkan, tetapi kandungan, UI dan polish permainan masih dalam pembangunan.",
     ctaLabel: "Main Mata Helang",
     url: "https://mata-helang-cari-kata.pages.dev/",
     artworkUrl: "assets/games/mata-helang-card.webp",
@@ -94,7 +93,35 @@ const games = {
     label: "Dunia pemerhatian",
     symbol: "MH",
     note: "",
-    meta: "Umur 5–15 • PC, Tablet & Mobile",
+    meta: "5 mod • 30 Kad Raka"
+  },
+  kedaiAdik: {
+    title: "Kedai Adik",
+    description: "Belajar mengira, mengenal warna, memadan objek dan menyusun corak melalui permainan ceria bersama Affan dan KIBI.",
+    summary: "Permainan pembelajaran awal untuk kanak-kanak berumur 4 hingga 6 tahun. Terokai lima modul interaktif bersama Affan dan KIBI.",
+    details: [
+      ["Fokus", "Pembelajaran awal"],
+      ["Umur sasaran", "4–6 tahun"],
+      ["Modul", "5"],
+      ["Misi", "50"],
+      ["Kemahiran", "Mengira, mengenal objek, warna, padanan dan corak"],
+      ["Peranti", "PC, tablet dan telefon"],
+      ["Bayaran", "Percuma"],
+      ["Pendaftaran", "Tidak diperlukan"],
+      ["Status", "Beta"]
+    ],
+    developmentNote: "Kedai Adik masih dalam pembangunan dan penambahbaikan. Kandungan serta pengalaman permainan mungkin berubah berdasarkan ujian dan maklum balas.",
+    ctaLabel: "Main Kedai Adik",
+    url: "https://kedai-adik.pages.dev/",
+    artworkUrl: "assets/games/kedai-adik-card.webp",
+    logoUrl: "",
+    logoEmbedded: true,
+    artworkAlt: "Kedai Adik — pembelajaran awal bersama Affan dan KIBI",
+    className: "kedai-adik",
+    label: "Dunia pembelajaran awal",
+    symbol: "KA",
+    note: "",
+    meta: "Umur 4–6 • 5 modul pembelajaran",
     statusBadge: "BETA"
   }
 };
