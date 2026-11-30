@@ -189,3 +189,17 @@ body.modal-open{overflow:hidden}
 .connection-status[data-variant="online"]{background:#087950}
 .connection-status[hidden]{display:none}
 @media(max-width:680px){.connection-status{bottom:.75rem;font-size:.86rem}}
+
+/* BUKU-P02: scoped library promotion; existing game layouts unchanged. */
+.site-nav .nav-books{color:#075e62;white-space:nowrap}
+.book-promo-section{padding:0 0 clamp(3rem,6vw,5rem)}
+.book-promo{display:flex;align-items:center;gap:clamp(1rem,3vw,2rem);padding:clamp(1.25rem,3.5vw,2.5rem);border:1px solid #b9dcd5;border-radius:var(--radius);background:#e9f7f2;color:var(--navy)}
+.book-promo-icon{flex:0 0 88px;height:88px;display:grid;place-items:center;border-radius:20px;background:#ccece3}
+.book-promo-copy{flex:1;min-width:0}
+.book-promo-copy .eyebrow{color:#075e62;margin-bottom:.5rem}
+.book-promo-copy h2{font-size:clamp(1.65rem,3vw,2.4rem);margin-bottom:.6rem}
+.book-promo-copy>p:last-child{margin:0;color:#365c60}
+.book-promo-link{flex-shrink:0;gap:.4rem;text-align:center}
+@media(min-width:901px) and (max-width:1120px){.site-nav{gap:.8rem;font-size:.85rem}.site-nav .nav-cta{padding-inline:.7rem}}
+@media(max-width:900px){.book-promo{flex-wrap:wrap}.book-promo-link{margin-left:0}}
+@media(max-width:680px){.book-promo{display:grid;grid-template-columns:1fr;justify-items:start}.book-promo-icon{width:72px;height:72px}.book-promo-link{width:100%;white-space:normal}}
